@@ -26,18 +26,16 @@
 \newcommand{\preencher}[1]{\textcolor{red!70!black}{\textit{[#1]}}}
 
 % ----------------------------------------------------------------------
-%  Bloco de funcionalidade (Seção 1)
-%  Uso: \begin{funcionalidade}{Nome}{Entradas}{Saídas}{Restrições}
-%         \item função específica ...
-%       \end{funcionalidade}
+%  Comandos auxiliares do template
 % ----------------------------------------------------------------------
-\newenvironment{funcionalidade}[4]{%
-  \subsection{#1}
-  \noindent\textbf{Dados de entrada:} #2\par
-  \noindent\textbf{Dados de saída:} #3\par
-  \noindent\textbf{Restrições:} #4\par
-  \noindent\textbf{Funções específicas:}
-  \begin{itemize}
-}{%
-  \end{itemize}
-}
+% Tabela de requisitos (funcionais ou não funcionais). Cada linha:
+%   ID & Descrição & Prioridade & Obrigatoriedade & Estabilidade & V1? \\
+\newcommand{\cabecalhoreq}{%
+  \toprule
+  \textbf{ID} & \textbf{Descrição} & \textbf{Prior.} &
+  \textbf{Obrig.} & \textbf{Estab.} & \textbf{V1?} \\
+  \midrule}
+
+% Linha de aviso no início de cada seção do template
+\newcommand{\instrucao}[1]{%
+  \begin{quote}\small\textcolor{blue!50!black}{\textbf{Como preencher:} #1}\end{quote}}
