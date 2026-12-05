@@ -1,0 +1,55 @@
+% ======================================================================
+\section{Planejamento de Equipe}
+% ======================================================================
+
+\subsection{Pessoas Envolvidas}
+
+A equipe de desenvolvimento da \textit{Studemy} será composta por sete profissionais, conforme apresentado na Tabela~\ref{tab:custos-pessoal}: um desenvolvedor \textit{full-stack} pleno, cinco desenvolvedores \textit{full-stack} juniores e um analista de testes (QA) júnior.
+
+O desenvolvedor pleno atuará como líder técnico, sendo responsável pela definição e manutenção da arquitetura, orientação dos desenvolvedores juniores, revisão de código e acompanhamento da integração entre os módulos. Os cinco desenvolvedores juniores serão responsáveis pela implementação das funcionalidades, incluindo interface, regras de negócio, persistência de dados e testes unitários. O analista de testes ficará responsável pelo planejamento e execução dos testes funcionais e de integração, além do registro e acompanhamento dos defeitos identificados.
+
+A \textit{Studemy} deverá disponibilizar um representante para esclarecer requisitos, definir prioridades e validar as entregas. Esse representante não integra a equipe contratada e, portanto, não acrescenta custos às estimativas da Seção~\ref{sec:estimativas}.
+
+\subsection{Organização da Equipe}
+
+O projeto adotará uma abordagem híbrida, combinando o modelo de ciclo de vida incremental com práticas do Scrum.
+
+No nível macro, o desenvolvimento será organizado em três incrementos funcionais. O primeiro compreenderá os módulos de gestão de alunos e professores, o segundo contemplará a gestão de cursos e turmas e o terceiro incluirá a gestão de matrículas e pagamentos. Essa sequência considera as dependências entre as funcionalidades e permite validar progressivamente as partes do sistema antes da implantação final.
+
+No nível operacional, as atividades serão executadas em \textit{sprints} de duas semanas, com planejamento, implementação, testes e revisão das funcionalidades desenvolvidas. Ao final de cada \textit{sprint}, a equipe deverá apresentar os resultados obtidos e avaliar os ajustes necessários para o ciclo seguinte. A conclusão de cada incremento funcional será registrada como um marco do cronograma e acompanhada de sua validação pela \textit{Studemy}.
+
+Na organização baseada em Scrum, considerando o porte do projeto e a restrição orçamentária, o desenvolvedor pleno acumulará as responsabilidades de líder técnico e \textit{Scrum Master}, facilitando as atividades da equipe e auxiliando na remoção de impedimentos. Os cinco desenvolvedores juniores e o analista de testes atuarão como \textit{Developers}, compartilhando a responsabilidade pela construção e qualidade das entregas. O representante da \textit{Studemy} exercerá a função de \textit{Product Owner}, sendo responsável pela priorização das funcionalidades e pela validação dos resultados.
+
+
+\subsection{Características e Fatores Considerados}
+
+A composição da equipe foi definida considerando os fatores propostos por Pressman~\cite{pressman}, englobando a complexidade do problema, o tamanho do sistema, o tempo de vida da equipe, o orçamento disponível, a rigidez do prazo de entrega, a modularidade das funcionalidades, os requisitos de qualidade e a sociabilidade exigida.
+
+A \textit{Studemy} consiste principalmente em operações de cadastro, consulta e gerenciamento de informações, utilizando tecnologias amplamente adotadas no desenvolvimento web. Essas características permitem distribuir a implementação entre desenvolvedores juniores com o acompanhamento técnico adequado. No entanto, as regras de matrícula, disponibilidade de professores e integridade dos dados exigem atenção durante o desenvolvimento e a integração.
+
+A restrição orçamentária também influenciou a formação da equipe. Conforme demonstrado na Seção~\ref{sec:estimativas}, a contratação de um desenvolvedor sênior elevaria os custos além do limite estabelecido. Assim, optou-se por um desenvolvedor pleno responsável pela liderança técnica e cinco desenvolvedores juniores, buscando equilibrar custo e capacidade de execução.
+
+O tamanho estimado (147 PF) e a rigidez do prazo de implantação exigem a realização de atividades em paralelo. A divisão do sistema em módulos facilita essa distribuição, enquanto a integração frequente busca reduzir problemas decorrentes do desenvolvimento simultâneo.
+
+Por fim, a necessidade de armazenar dados pessoais e informações de pagamentos exige mecanismos rigorosos de verificação da qualidade. Por esse motivo, a equipe contará com um analista de testes dedicado e adotará revisões de código, testes automatizados e validação das entregas ao longo do projeto.
+
+\subsection{Paradigma Organizacional}
+
+Será adotado o paradigma organizacional aberto~\cite{pressman}, que combina coordenação formal das atividades com colaboração entre os integrantes.
+
+A escolha considera a necessidade de uma liderança técnica definida, devido à experiência limitada de parte da equipe, sem concentrar todas as decisões operacionais em um único profissional. O líder técnico será responsável por orientar a arquitetura e manter os padrões de desenvolvimento, enquanto os demais integrantes poderão discutir soluções, propor melhorias e colaborar na resolução de problemas.
+
+Esse modelo favorece a comunicação e a integração entre os módulos, além de ser compatível com a execução das atividades em \textit{sprints} e com a validação incremental do sistema.
+
+\subsection{Estratégias de Coordenação e Comunicação}
+
+A coordenação da equipe será realizada por meio de mecanismos formais e informais de comunicação~\cite{pressman}:
+
+\begin{itemize}
+  \item \textbf{Comunicação formal e impessoal:} Compreenderá a documentação técnica, o quadro de tarefas, os registros de decisões e o acompanhamento das atividades por \textit{sprint}. Esses instrumentos permitirão consultar responsabilidades, prioridades e o andamento do desenvolvimento.
+  \item \textbf{Comunicação formal e interpessoal:} Ocorrerá nas reuniões previstas pelo Scrum. Cada \textit{sprint} começará com uma \textit{Sprint Planning} para definir as atividades do ciclo. Durante sua execução, serão realizadas \textit{Daily Scrums} de até 15 minutos para acompanhar o progresso e identificar impedimentos. Ao final, a \textit{Sprint Review} permitirá apresentar os resultados ao representante da \textit{Studemy}, enquanto a \textit{Sprint Retrospective} será utilizada para avaliar o processo de trabalho e identificar melhorias.
+  \item \textbf{Comunicação informal e interpessoal:} Ocorrerá por meio de conversas diretas entre os integrantes e programação em pares, especialmente para esclarecer dúvidas técnicas e solucionar problemas de implementação.
+  \item \textbf{Comunicação eletrônica:} Utilizará ferramentas de mensagens instantâneas, videoconferência e e-mail. O versionamento do código será realizado em repositório compartilhado, com alterações submetidas a revisão antes de sua integração à versão principal.
+\end{itemize}
+
+Essas práticas buscam manter a equipe alinhada, identificar dificuldades antecipadamente e assegurar que os incrementos sejam integrados e validados durante o desenvolvimento.

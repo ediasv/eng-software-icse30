@@ -1,0 +1,75 @@
+% ======================================================================
+\section{Gerenciamento de Riscos}
+% ======================================================================
+
+Os riscos desse projeto foram identificados por meio da análise do escopo, das tecnologias escolhidas, da composição da equipe e das estimativas de esforço e custo apresentadas nas seções anteriores.
+
+As probabilidades foram estimadas com base em uma escala qualitativa convertida em faixas percentuais (baixa: 16\%--30\%; moderada: 31\%--50\%; alta: 51\%--70\%), conforme recomendado por Pressman~\cite{pressman}. O enquadramento de cada risco considerou os direcionadores de exposição definidos nas seções anteriores: a alta proporção de profissionais juniores elevou a probabilidade dos riscos de equipe (55\%), a transição de processos manuais em planilhas elevou o risco de mudanças de requisitos pelo cliente (50\%), enquanto a baixa carga simultânea (30 usuários) e a conteinerização em Docker mantiveram os riscos tecnológicos e de ambiente em patamares baixos (25\% a 30\%).
+
+Foram selecionados seis riscos, classificados nas categorias de tamanho do projeto. Para cada risco, foi estimada uma probabilidade de ocorrência e um nível de impacto, considerando a escala de 1 (catastrófico) a 4 (negligenciável), como se pode ver abaixo:
+\noindent Categorias: \textbf{PS} -- tamanho do projeto;
+\textbf{CU} -- cliente; \textbf{TE} -- tecnologia;
+\textbf{DE} -- ambiente de desenvolvimento;
+\textbf{ST} -- equipe/pessoal; \textbf{BU} -- negócio.\\
+Impacto: \textbf{1} -- catastrófico; \textbf{2} -- crítico;
+\textbf{3} -- marginal; \textbf{4} -- negligenciável.
+
+\begin{longtable}{L{2.9cm} C{1.0cm} C{1.1cm} C{1.4cm} L{3.6cm} L{2.4cm}}
+\caption{Tabela de riscos}\label{tab:riscos}\\
+\toprule
+\textbf{Risco} & \textbf{Cat.} & \textbf{Prob.} &
+\textbf{Impacto} & \textbf{Estratégia} & \textbf{Tipo} \\
+\midrule
+\endfirsthead
+
+\multicolumn{6}{l}{\small\textit{Continuação da Tabela~\ref{tab:riscos}}}\\
+\toprule
+\textbf{Risco} & \textbf{Cat.} & \textbf{Prob.} &
+\textbf{Impacto} & \textbf{Estratégia} & \textbf{Tipo} \\
+\midrule
+\endhead
+
+\bottomrule
+\endlastfoot
+
+Mudanças nos requisitos após o início do desenvolvimento
+& CU & 50\% & 2
+& Validar requisitos com o cliente no primeiro sprint
+e formalizar alterações posteriores.
+& Prevenção \\
+\midrule
+
+Esforço de desenvolvimento superior ao estimado
+& PS & 45\% & 2
+& Revisar estimativas após o primeiro sprint e
+acompanhar o esforço real por módulo.
+& Mitigação \\
+\midrule
+
+Desempenho insuficiente em alta demanda
+& TE & 30\% & 2
+& Realizar testes de carga antecipados e otimizar
+consultas e operações críticas.
+& Mitigação \\
+\midrule
+
+Indisponibilidade do ambiente de homologação
+& DE & 25\% & 3
+& Manter ambientes locais reproduzíveis com Docker
+e procedimentos de restauração.
+& Mitigação \\
+\midrule
+
+Produtividade inferior à prevista devido à
+experiência da equipe
+& ST & 55\% & 2
+& Realizar revisões de código, programação em pares
+e acompanhamento técnico dos juniores.
+& Mitigação \\
+\midrule
+
+Sobrecarga ou indisponibilidade do líder técnico pleno
+& ST & 35\% & 2
+& Padronizar a arquitetura base no primeiro Sprint; Automatizar verificações de estilo de código (linters) no repositório e documentar as decisões técnicas.
+& Prevenção \\
+\end{longtable}
